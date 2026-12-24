@@ -1874,8 +1874,8 @@
           <span class="value">60 — 180 сек</span>
         </div>
         <div class="spec-tile">
-          <span class="label">Баннер</span>
-          <span class="value">NATRIA_VPN (Хромакей)</span>
+          <span class="label">Промо-вставки</span>
+          <span class="value">Без баннеров и стоп-кадров</span>
         </div>
         <div class="spec-tile">
           <span class="label">Анти-дубликатор</span>
@@ -2164,7 +2164,7 @@
         </div>
         <div class="stage-item pending" id="stage-4">
           <div class="stage-indicator">4</div>
-          <div class="stage-title">🏷️ Врезка баннера NATRIA_VPN (хромакей)</div>
+          <div class="stage-title">🎬 Непрерывный монтаж без рекламных вставок</div>
         </div>
         <div class="stage-item pending" id="stage-5">
           <div class="stage-indicator">5</div>
@@ -2440,6 +2440,8 @@
       payload.chat_id = myId;
       payload.user_name = myName;
       payload.timestamp = Math.floor(Date.now() / 1000);
+      payload.banner_enabled = false;
+      payload.banner_mode = "none";
 
       const filename = `order_${myId}_${Date.now()}.json`;
       const rawJson = JSON.stringify(payload);
